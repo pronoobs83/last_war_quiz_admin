@@ -1,1 +1,1 @@
-"# Last War Quiz API" 
+"# Last War Quiz app" 
