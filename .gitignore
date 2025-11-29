@@ -1,0 +1,35 @@
+# Node modules
+quiz_backend/node_modules/
+
+# Environment variables
+quiz_backend/.env
+
+# Logs
+*.log
+quiz_backend/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Flutter
+quiz_app/.dart_tool/
+quiz_app/.flutter-plugins
+quiz_app/.flutter-plugins-dependencies
+quiz_app/.packages
+quiz_app/build/
+quiz_app/pubspec.lock
+
+# Flutter SDK (already installed in this workspace)
+flutter_sdk/
+
+# Misc
+.env.local
+.env.production
+*.pid
